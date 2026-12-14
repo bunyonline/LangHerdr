@@ -72,7 +72,7 @@ The **Agents** sidebar integrates ordinary Herdr agents and live LangHerdr workf
 
 ### Auto-Approve and Labs
 
-The **Auto-Approve** iOS-style switch starts OFF for each run. Toggle it to turn automation on or off. Start the initial discussion yourself and click **Prepare plan** or **Prepare review** when ready. Turning automation on at a pending intermediate decision advances it immediately.
+The **Auto-Approve** Switch starts OFF for each run. Toggle it to turn automation on or off. Start the initial discussion yourself and click **Prepare plan** or **Prepare review** when ready. Turning automation on at a pending intermediate decision advances it immediately.
 
 Auto-Approve advances scope, plan approval and intermediate test gates, including retests after Advisor fixes. This skips waiting for manual testing. It does not execute tests or prove they passed. Automatic decisions are marked in Progress View and in the project audit. **Final approval always waits for you**, including the combined test and approval step in SAW Only. The three-round review pause, revision checks, manual pause and harness permission prompts still apply.
 
