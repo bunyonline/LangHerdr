@@ -1,0 +1,56 @@
+export const profiles = {
+  'SAW Only': ['scope', 'work', 'verify', 'test', 'complete'],
+  'SAW+RC': ['scope', 'work', 'verify', 'test', 'advisor', 'final', 'complete'],
+  'Reduced MAWF Only': ['scope', 'approval', 'work', 'verify', 'final', 'complete'],
+  'Reduced MAWF+RC': ['scope', 'approval', 'work', 'verify', 'test', 'advisor', 'final', 'complete'],
+  'Full MAWF Only': [
+    'scope',
+    'brainstorm',
+    'plan',
+    'approval',
+    'work',
+    'verify',
+    'pair',
+    'final',
+    'complete',
+  ],
+  'Full MAWF+RC': [
+    'scope',
+    'brainstorm',
+    'plan',
+    'approval',
+    'work',
+    'verify',
+    'pair',
+    'advisor',
+    'final',
+    'complete',
+  ],
+  'RC Only': ['scope', 'advisor', 'final', 'complete'],
+}
+export const labels = {
+  scope: 'Discuss scope',
+  brainstorm: 'Buddy feedback',
+  plan: 'Refine plan',
+  approval: 'Plan approval',
+  work: 'Implement',
+  verify: 'Coordinator check',
+  pair: 'Joint review',
+  advisor: 'Advisor review',
+  test: 'Your test',
+  final: 'Final approval',
+  complete: 'Complete',
+}
+export const initial = {
+  Coordinator: 'claude',
+  Buddy: 'agy:gemini-4-neon-high',
+  Advisor: 'codex',
+  Workers: 'codex',
+}
+export const choices = [
+  'claude',
+  'codex',
+  'claude:opus',
+  'claude:sonnet',
+  ...['high', 'xhigh', 'medium', 'low'].map((level) => 'agy:gemini-4-neon-' + level),
+]

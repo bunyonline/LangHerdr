@@ -1,0 +1,10 @@
+{
+  "place": "none",
+  "focusable": true,
+  "palette": [{
+    "title": "LangHerdr · New workflow tab",
+    "command": "tab.new",
+    "args": {"mod":"langherdr","name":"LangHerdr"},
+    "words": "workflow agents progress"
+  }]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "langherdr",
+  "version": "0.0.4",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "bin": {
+    "langherdr": "src/cli.ts"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "check:mod": "herdr-app check mod",
+    "install:mod": "node scripts/install.ts",
+    "live": "node scripts/probe.ts",
+    "format": "prettier --write src mod/*.js desktop/*.js scripts test"
+  },
+  "dependencies": {
+    "@langchain/core": "1.5.2",
+    "@langchain/langgraph": "1.7.7",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "prettier": "3.9.10",
+    "typescript": "5.9.3"
+  }
+}
